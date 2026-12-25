@@ -31,6 +31,7 @@ Notes are plain Markdown files in `content/`. They're turned into HTML at build 
 | Google IT Support | Google | Professional Certificate | In progress |
 | Data Structures and Algorithms | UC San Diego | Specialization | In progress |
 | Digital Technologies and the Future of Manufacturing | University of Michigan | Specialization | In progress |
+| Game Design and Development with Unity | Michigan State University | Specialization | In progress |
 
 More will be added as I take them.
 
@@ -151,7 +152,7 @@ Create `content/<slug>/program.json`. VS Code autocompletes the fields from `pro
   "shortTitle": "Short name",
   "provider": "University or company",
   "kind": "Specialization",
-  "order": 4,
+  "order": 5,
   "status": "in-progress",
   "description": "One or two sentences.",
   "url": "https://www.coursera.org/…",
@@ -192,6 +193,6 @@ The MIT License covers the code only. It does not cover the notes or images in `
 
 ## Disclaimer
 
-These are my personal study notes. Course material, including images taken from Coursera readings, belongs to Coursera and the respective course providers. This project is not affiliated with or endorsed by Coursera, Google, UC San Diego or the University of Michigan.
+These are my personal study notes. Course material, including images taken from Coursera readings and videos, belongs to Coursera and the respective course providers. This project is not affiliated with or endorsed by Coursera, Google, UC San Diego, the University of Michigan, Michigan State University or Unity Technologies.
 
 Fonts: Stardom and General Sans by [Indian Type Foundry](https://www.indiantypefoundry.com/), distributed through [Fontshare](https://www.fontshare.com/) under the ITF Free Font License.

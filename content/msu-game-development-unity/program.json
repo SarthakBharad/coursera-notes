@@ -1,0 +1,39 @@
+{
+  "$schema": "../../program.schema.json",
+  "title": "Game Design and Development with Unity Specialization",
+  "shortTitle": "Game Development with Unity",
+  "provider": "Michigan State University",
+  "kind": "Specialization",
+  "order": 4,
+  "status": "in-progress",
+  "description": "Designing and building games in Unity, from a 2D shooter to a 3D platformer, ending with a capstone game of my own.",
+  "url": "https://www.coursera.org/specializations/game-design-and-development",
+  "courses": [
+    {
+      "title": "Game Design and Development 1: 2D Shooter",
+      "url": "https://www.coursera.org/learn/game-design-and-development-1",
+      "modules": [
+        "From Game Player to Game Developer",
+        "Understanding Core Unity Concepts",
+        "Building Your First Game",
+        "Coding Gameplay Systems and Finishing Up"
+      ]
+    },
+    {
+      "title": "Game Design and Development 2: 2D Platformer",
+      "url": "https://www.coursera.org/learn/game-design-and-development-2"
+    },
+    {
+      "title": "Game Design and Development 3: 3D Shooter",
+      "url": "https://www.coursera.org/learn/game-design-and-development-3"
+    },
+    {
+      "title": "Game Design and Development 4: 3D Platformer",
+      "url": "https://www.coursera.org/learn/game-design-and-development-4"
+    },
+    {
+      "title": "Game Design and Development 5: Capstone Project",
+      "url": "https://www.coursera.org/learn/game-design-and-development-5"
+    }
+  ]
+}

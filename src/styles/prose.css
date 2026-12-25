@@ -320,8 +320,11 @@
   cursor: zoom-in;
 }
 .zoom img {
-  width: 100%;
+  /* Wide images fill the column; tall ones stop at a readable height and are centred. */
+  width: auto;
   height: auto;
+  max-height: 620px;
+  margin-inline: auto;
   border: 1px solid var(--border);
   border-radius: 14px;
   background: #fff;
