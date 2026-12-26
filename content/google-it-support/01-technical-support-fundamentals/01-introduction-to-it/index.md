@@ -1184,12 +1184,14 @@ Course 2 (Computer Networking) builds directly on this.
 > 4. Convert `00001101` to decimal.
 
 > **Try it (decimal → binary):**
+>
 > 5. Convert **179** to binary. *(from the reading)*
 > 6. Convert **42** to binary.
 > 7. Convert **200** to binary.
 > 8. Convert **7** to binary (as a full 8-bit byte).
 
 > **Try it (bonus):**
+>
 > 9. Decode this ASCII message: `01001000 01101001`
 > 10. In binary, what number comes right after `01111111`?
 
